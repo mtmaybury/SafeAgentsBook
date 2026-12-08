@@ -12,6 +12,6 @@ Collection of chapters from IJCAI Workshop on Safe Agents
    [Submissions](https://chairingtool.com/conferences/safer2026/main-track?role=author)
 
 <h1> Copyright Form </h1> 
-    [Submissions](https://github.com/mtmaybury/SafeAgentsBook/blob/main/SNCS_Safe_Agents_Proceed_Paper_Copright-AUTHOR_TITLE.docx)
+    [Copyright Form](https://github.com/mtmaybury/SafeAgentsBook/blob/main/SNCS_Safe_Agents_Proceed_Paper_Copright-AUTHOR_TITLE.docx)
  </body>
 </html>
