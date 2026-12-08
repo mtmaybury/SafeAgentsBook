@@ -10,5 +10,8 @@ Collection of chapters from IJCAI Workshop on Safe Agents
 [CFP](https://github.com/mtmaybury/SafeAgentsBook/blob/main/2.%20Book%20CFP%20-%20SAFE%20Agent%20Roadmapping%20Book.pdf)
 <h1> Submissions should be made to </h1> 
    [Submissions](https://chairingtool.com/conferences/safer2026/main-track?role=author)
+
+<h1> Copyright Form </h1> 
+    [Submissions](https://github.com/mtmaybury/SafeAgentsBook/blob/main/SNCS_Safe_Agents_Proceed_Paper_Copright-AUTHOR_TITLE.docx)
  </body>
 </html>
